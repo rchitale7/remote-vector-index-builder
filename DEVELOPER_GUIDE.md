@@ -1,4 +1,4 @@
-[Developer Guide](#developer-guide)
+t[Developer Guide](#developer-guide)
 - [Getting Started](#getting-started)
     - [Fork OpenSearch Remote Vector Index Builder Repo](#fork-remote-vector-index-builder-repo)
     - [Install Prerequisites](#install-prerequisites)
